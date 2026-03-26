@@ -1,0 +1,4 @@
+core_name,smiles
+benz_core,C=CC(=O)Nc1ccc([*:1])cc1
+naph_core,C=CC(=O)Nc1ccc2ccccc2c([*:1])1
+quin_core,[*:1]c1ccc2ncccc2c1
