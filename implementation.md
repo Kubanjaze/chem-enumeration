@@ -38,6 +38,15 @@ Outputs:
 
 ---
 
+## Key Concepts
+- **Virtual library enumeration**: Combinatorial generation of compounds by attaching R-groups to scaffold cores at defined attachment points
+- **Dummy atom replacement**: `AllChem.ReplaceSubstructs(core, Chem.MolFromSmarts("[#0]"), rg_mol, replaceAll=True)` swaps `[*:1]` placeholder atoms with R-group fragments
+- **Attachment point convention**: `[*:1]` in core SMILES maps to RDKit dummy atom (atomic number 0), queried via `[#0]` SMARTS pattern
+- **Library-level property profiling**: Aggregate statistics (mean/min/max of MolWt, LogP, TPSA) across all enumerated compounds characterize the chemical space covered
+- **RO5 compliance at scale**: Batch application of Lipinski filters (MW <= 500, LogP <= 5, HBD <= 5, HBA <= 10) to every enumerated compound reports library-wide drug-likeness rate
+
+---
+
 ## 2. Architecture
 
 ```
